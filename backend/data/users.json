@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "student_default",
+    "name": "Praveen Yadav",
+    "email": "student@cnc.com",
+    "password": "$2a$10$7v.S1fB7X/r50r6V4kU5E.M2m0Hwq5c3Z3kC/1zZ/w4Uq4j6gYnqy",
+    "enrolledCourses": [
+      "BIG-IP F5 LTM",
+      "PaloAlto",
+      "MVIP"
+    ],
+    "certificateCode": "CNC-2026-8801",
+    "role": "student"
+  }
+]

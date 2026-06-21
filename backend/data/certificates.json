@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "cert_1",
+    "certificateNumber": "CNC-2026-8801",
+    "studentName": "Praveen Yadav",
+    "course": "BIG-IP F5 LTM & Job Guarantee MVIP",
+    "issueDate": "2026-06-15",
+    "grade": "Distinction",
+    "status": "Verified"
+  }
+]

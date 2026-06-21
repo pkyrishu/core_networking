@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "blog_1",
+    "title": "Understanding BIG-IP F5 LTM Load Balancing Methods",
+    "author": "Admin CNC",
+    "category": "MultiVendor",
+    "date": "2026-06-18",
+    "readTime": "5 min read",
+    "content": "BIG-IP F5 Local Traffic Manager (LTM) manages network traffic using various load balancing methods. The most common methods include Round Robin, Ratio, Least Connections, and Fastest. Choosing the right method depends heavily on server capacities and application state consistency requirements. In this article, we unpack how to select and configure the optimal method for web application environments.",
+    "comments": [
+      {
+        "user": "Rohan K.",
+        "text": "This explained F5 LTM load balancing very clearly! Thanks."
+      }
+    ]
+  },
+  {
+    "_id": "blog_2",
+    "title": "Getting Started with Palo Alto Security Policies",
+    "author": "Security Architect",
+    "category": "Security",
+    "date": "2026-06-10",
+    "readTime": "7 min read",
+    "content": "Palo Alto Networks firewalls use security policies to control traffic flowing through network zones. Unlike traditional port-based firewalls, Palo Alto uses App-ID and User-ID to identify applications and users, allowing for deep, fine-grained access control. Learn how to construct rules that follow the principle of least privilege while ensuring essential applications run smoothly.",
+    "comments": []
+  },
+  {
+    "_id": "blog_3",
+    "title": "Dynamic Routing: Why Service Providers rely on BGP/MPLS",
+    "author": "Network Guru",
+    "category": "R & S / Enterprise",
+    "date": "2026-06-05",
+    "readTime": "10 min read",
+    "content": "Dynamic routing protocols form the backbone of modern internet routing. Border Gateway Protocol (BGP) acts as the routing engine of the Internet, while Multiprotocol Label Switching (MPLS) enables efficient data forwarding. Together, BGP and MPLS allow service providers to build scalable, private Virtual Private Networks (VPNs) for enterprises, ensuring network performance and traffic isolation.",
+    "comments": []
+  }
+]
